@@ -21,7 +21,7 @@ Thank you for visiting my GitHub profile. Let's collaborate, learn, and build am
 🚀 Happy Coding! 🖥️🚀
 
 * 🌍  I'm based in India
-* 🖥️  See my portfolio at [CodeWithVetri](http://codewithvetri.web.app/)
+* 🖥️  See my portfolio at [CodeWithVetri](http://codewithvetri.in/)
 * ✉️  You can contact me at [vetrivel.galaxy@gmail.com](mailto:vetrivel.galaxy@gmail.com)
 
 <a href="https://www.github.com/Vetrivel-VP" target="_blank" rel="noreferrer"><img
