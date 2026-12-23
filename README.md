@@ -1,74 +1,61 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Vetrivel Ravi
-=====================================================================================================================================
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/hero-dark.svg"><img src="assets/profile/hero-light.svg" alt="Vetrivel Ravi. I build full-stack apps, then teach how they work." width="100%"></picture>
 
-Content Creator & Freelanzer
-----------------------------
-
-Hello and welcome to my GitHub profile! I'm Vetrivel Ravi, a passionate and experienced Full-Stack Web Developer, Freelancer, and Content Creator on YouTube.  I have a strong background in web development, with a focus on building robust and scalable web applications. My journey in the world of programming began several years ago, and I've had the privilege of working with a wide range of technologies and frameworks. 
-
-### 💼 Freelancing
-
-In addition to my development skills, I'm a dedicated freelancer who has successfully completed numerous web development projects for clients worldwide. My ability to understand and deliver on my clients' specific requirements has earned me a reputation for reliability and professionalism. 
-
-### 📹 YouTube Content Creator
-
-You can also find me on YouTube under the channel name \[Vetrivel Ravi\](https://www.youtube.com/@vetrivelravi). With a community of over 20,000+ subscribers, I'm passionate about sharing my knowledge and expertise with aspiring developers and tech enthusiasts. My YouTube channel features a wide range of tutorials, coding challenges, and insights into web development trends. Whether you're a beginner looking to learn the basics or an experienced developer seeking to level up your skills, you'll find valuable content on my channel. 
-
-🌟 Let's Connect I'm always eager to connect with fellow developers, freelancers, and tech enthusiasts. Feel free to reach out to me via GitHub, or connect with me on \[YouTube\](https://www.youtube.com/@vetrivelravi) for exciting coding tutorials and discussions. 
-
-Thank you for visiting my GitHub profile. Let's collaborate, learn, and build amazing things together in the world of web development! 
-
-🚀 Happy Coding! 🖥️🚀
-
-* 🌍  I'm based in India
-* 🖥️  See my portfolio at [CodeWithVetri](http://codewithvetri.in/)
-* ✉️  You can contact me at [vetrivel.galaxy@gmail.com](mailto:vetrivel.galaxy@gmail.com)
-
-<a href="https://www.github.com/Vetrivel-VP" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/Vetrivel-VP?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
-
-### Support Me
-
-<ul style="list-style-type: none; margin: 0;">
-
-<li style="display: inline-block; margin-right: 0.25rem;"><a href="https://www.buymeacoffee.com/vetrivelravi"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="150"/></a></li>
-
-</ul>
-
-### 🌐 Full-Stack Expertise
-
-As a Full-Stack Web Developer, I am well-versed in both front-end and back-end technologies. Here's a glimpse of my skill set: 
-
-### Skills
-
-
-<p align="left">
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" width="36" height="36" alt="PHP" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="36" height="36" alt="NextJs" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a><a href="https://mui.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/materialui-colored.svg" width="36" height="36" alt="Material UI" /></a><a href="https://redux.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" width="36" height="36" alt="Redux" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" width="36" height="36" alt="Fast API" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" width="36" height="36" alt="Express" /></a><a href="https://graphql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/graphql-colored.svg" width="36" height="36" alt="GraphQL" /></a><a href="https://docs.nestjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nestjs-colored.svg" width="36" height="36" alt="NestJS" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a><a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" width="36" height="36" alt="Firebase" /></a><a href="https://flask.palletsprojects.com/en/2.0.x/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flask-colored.svg" width="36" height="36" alt="Flask" /></a><a href="https://www.heroku.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/heroku-colored.svg" width="36" height="36" alt="Heroku" /></a><a href="https://dotnet.microsoft.com/en-us/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dot-net-colored.svg" width="36" height="36" alt=".NET" /></a><a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/django-colored.svg" width="36" height="36" alt="Django" /></a><a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored.svg" width="36" height="36" alt="Photoshop" /></a><a href="https://www.adobe.com/uk/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/illustrator-colored.svg" width="36" height="36" alt="Illustrator" /></a><a href="https://www.adobe.com/uk/products/premiere.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/premierepro-colored.svg" width="36" height="36" alt="Premiere Pro" /></a><a href="https://www.adobe.com/uk/products/xd.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/xd-colored.svg" width="36" height="36" alt="XD" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a><a href="https://metamask.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/metamask-colored.svg" width="36" height="36" alt="MetaMask" /></a><a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" width="36" height="36" alt="Google Cloud" /></a>
+<p>
+  <a href="https://codewithvetri.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/website-dark.svg"><img src="assets/profile/website-light.svg" alt="Website" height="40"></picture></a>
+  <a href="https://www.youtube.com/@vetrivelravi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/youtube-dark.svg"><img src="assets/profile/youtube-light.svg" alt="YouTube" height="40"></picture></a>
+  <a href="https://www.linkedin.com/in/velvetri/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/linkedin-dark.svg"><img src="assets/profile/linkedin-light.svg" alt="LinkedIn" height="40"></picture></a>
+  <a href="https://www.instagram.com/vetrivel_ravi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/instagram-dark.svg"><img src="assets/profile/instagram-light.svg" alt="Instagram" height="40"></picture></a>
+  <a href="mailto:admin@codewithvetri.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/email-dark.svg"><img src="assets/profile/email-light.svg" alt="Email me" height="40"></picture></a>
 </p>
 
+I'm Vetri, a full-stack developer in Tamil Nadu, India, with 7+ years of experience. I run [CodeWithVetri](https://codewithvetri.in) and Mahalakshmi Design Studioz, where my team and I build web apps and websites for clients.
 
-### Socials
+I also teach what I build, one complete project at a time, from the first line of code to a live deployment. More than **25,000 people** subscribe on [YouTube](https://www.youtube.com/@vetrivelravi), and more than **8,800 developers** have signed up on CodeWithVetri.
 
-<p align="left"> <a href="https://discord.com/users/vetrivel-ravi" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /> </picture> </a> <a href="https://www.dribbble.com/Vetri0206" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/dribbble.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/dribbble.svg" width="32" height="32" /> </picture> </a> <a href="https://www.facebook.com/vetrivetri.vel.98" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/Vetrivel-VP" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="http://www.instagram.com/vetrivel_ravi" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/velvetri/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a> <a href="https://www.youtube.com/@VetrivelRavi" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" width="32" height="32" /> </picture> </a></p>
+## Recent work
 
-### Badges
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://tuckfold.demo.codewithvetri.in"><img src="assets/profile/tuckfold.jpg" alt="Tuckfold home page: a flat kraft sheet that folds into a paper bag" width="100%"></a>
+      <h3>Tuckfold</h3>
+      <p>A site for paper bag and pizza box makers, with a 3D designer, live prices, quotes and a staff admin.</p>
+      <p><sub>Next.js · TypeScript · Three.js · Supabase</sub></p>
+      <p><a href="https://tuckfold.demo.codewithvetri.in">Live demo</a> · <a href="https://codewithvetri.in/templates/tuckfold">Details</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://agni.demo.codewithvetri.in"><img src="assets/profile/agni.jpg" alt="Agni home page: a brass thali with eight dishes" width="100%"></a>
+      <h3>Agni</h3>
+      <p>A restaurant site that takes orders, books tables on a floor plan and runs the kitchen from an admin panel.</p>
+      <p><sub>Next.js · React · TypeScript · Tailwind CSS</sub></p>
+      <p><a href="https://agni.demo.codewithvetri.in">Live demo</a> · <a href="https://codewithvetri.in/templates/agni">Details</a></p>
+    </td>
+  </tr>
+</table>
 
-<b>My GitHub Stats</b>
+## Code you can read
 
-<a href="http://www.github.com/Vetrivel-VP"><img src="https://github-readme-stats.vercel.app/api?username=Vetrivel-VP&show_icons=true&hide=prs,&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="Vetrivel-VP's GitHub stats" /></a>
+- **[Seat booking system](https://github.com/Vetrivel-VP/understanding-booking-system-nextjs-prisma-2026)**: Pick seats on an interactive SVG map, with availability from a database.<br><sub>Next.js, Prisma, PostgreSQL</sub>
+- **[Personal finance tracker](https://github.com/Vetrivel-VP/expenses-tracker-web-app-nextjs-typescript-clerk-prisma-postgresssql)**: Income, expenses and savings with charts and monthly summaries.<br><sub>Next.js, Clerk, Prisma</sub>
+- **[AI mock interview](https://github.com/Vetrivel-VP/react-typescript-ai-mock-interview-november-2024)**: Practise interviews and get feedback on each answer from Gemini.<br><sub>React, TypeScript, Firebase</sub>
+- **[FastAPI and Firestore API](https://github.com/Vetrivel-VP/python-backend-server-api-using-firestore-fastapi-yt)**: A Python backend from one of my YouTube tutorials.<br><sub>FastAPI, Firestore</sub>
+- **[UI library](https://github.com/Vetrivel-VP/ui-library-2026)**: Loaders and React components to copy into your own project.<br><sub>React, CSS</sub>
 
-<a href="http://www.github.com/Vetrivel-VP"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Vetrivel-VP&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+## What I work with
 
-<a href="http://www.github.com/Vetrivel-VP"><img src="https://github-readme-activity-graph.cyclic.app/graph?username=Vetrivel-VP&bg_color=1c1917&color=ffffff&line=0891b2&point=ffffff&area_color=1c1917&area=true&hide_border=true&custom_title=GitHub%20Commits%20Graph" alt="GitHub Commits Graph" /></a>
+**Front end:** React, Next.js, TypeScript, Tailwind CSS, shadcn/ui, Redux<br>
+**Back end:** Node.js, Express, NestJS, Python, FastAPI, GraphQL<br>
+**Data and cloud:** PostgreSQL, MongoDB, Prisma, Firebase, Supabase<br>
+**Mobile and CMS:** React Native, Expo, WordPress
 
-<a href="https://github.com/Vetrivel-VP" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vetrivel-VP&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+## Learn with me
 
-<b>Top Repositories</b>
+- [Free project courses](https://codewithvetri.in/courses?price=free): a marketplace, a job portal, a food delivery app and more
+- [UI components](https://codewithvetri.in/components): React and Tailwind pieces, many of them free
+- [Resume builder](https://codewithvetri.in/resume): free, with no watermark
 
-<div width="100%" align="center"><a href="https://github.com/Vetrivel-VP/foodapp-yt-mar22" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Vetrivel-VP&repo=foodapp-yt-mar22&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a><a href="https://github.com/Vetrivel-VP/musicapp-mernstack" align="right"><img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Vetrivel-VP&repo=musicapp-mernstack&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div><br /><br /><br /><br /><br /><br /><br />
+## Work with me
 
-<br /><br /><br /><br /><br />
+Need a web app, a mobile app or a WordPress site? Email [admin@codewithvetri.in](mailto:admin@codewithvetri.in) with what you want to build and when you need it.
 
-<div width="100%" align="center"><a href="https://github.com/Vetrivel-VP/travel-advisor-react-native-app-oct-06-22" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Vetrivel-VP&repo=travel-advisor-react-native-app-oct-06-22&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a><a href="https://github.com/Vetrivel-VP/food-delivery-react" align="right"><img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Vetrivel-VP&repo=food-delivery-react&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div>
-
-
+<sub>Did a tutorial help you? You can [buy me a coffee](https://www.buymeacoffee.com/vetrivelravi).</sub>
