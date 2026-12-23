@@ -8,9 +8,16 @@
   <a href="mailto:admin@codewithvetri.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/email-dark.svg"><img src="assets/profile/email-light.svg" alt="Email me" height="40"></picture></a>
 </p>
 
-I'm Vetri, a full-stack developer in Tamil Nadu, India, with 7+ years of experience. I run [CodeWithVetri](https://codewithvetri.in) and Mahalakshmi Design Studioz, where my team and I build web apps and websites for clients.
+I'm Vetri, a full-stack developer in Tamil Nadu, India, with around 8 years in web development and teaching. I run Mahalakshmi Design Studioz, where my team and I build websites and web apps for clients, and [CodeWithVetri](https://codewithvetri.in), where I teach what I build.
 
-I also teach what I build, one complete project at a time, from the first line of code to a live deployment. More than **25,000 people** subscribe on [YouTube](https://www.youtube.com/@vetrivelravi), and more than **8,800 developers** have signed up on CodeWithVetri.
+**8,800+** developers on CodeWithVetri &nbsp;·&nbsp; **25,000+** [YouTube](https://www.youtube.com/@vetrivelravi) subscribers &nbsp;·&nbsp; **190+** stars on my [food delivery app](https://github.com/Vetrivel-VP/foodapp-yt-mar22)
+
+## What I can build for you
+
+- **Business websites:** Fast, mobile-friendly sites in Next.js or WordPress that you can update yourself
+- **Online stores:** Product pages, carts, orders and an admin panel to run it all
+- **Web apps:** Logins, bookings, dashboards and customer accounts
+- **AI features:** Practical AI tools inside your website or app
 
 ## Recent work
 
@@ -31,10 +38,32 @@ I also teach what I build, one complete project at a time, from the first line o
       <p><a href="https://agni.demo.codewithvetri.in">Live demo</a> · <a href="https://codewithvetri.in/templates/agni">Details</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://codewithvetri.in"><img src="assets/profile/codewithvetri.jpg" alt="CodeWithVetri home page: Build the apps companies hire for" width="100%"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>CodeWithVetri</h3>
+      <p>My own learning platform. It sells courses, templates and UI components, with user accounts, video lessons and a free resume builder.</p>
+      <p><sub>Next.js · Firebase · Bunny Stream · shadcn/ui</sub></p>
+      <p><a href="https://codewithvetri.in">Visit the site</a></p>
+    </td>
+  </tr>
 </table>
+
+<sub>Tuckfold and Agni are my studio's own website templates.</sub>
+
+## How a project runs
+
+1. **Plan:** you share the idea, and I reply with a clear scope and a fixed price.
+2. **Design:** you see the main page first and ask for changes.
+3. **Build:** you get a working link early, with regular updates.
+4. **Test:** I check it on phones, tablets and desktops.
+5. **Launch:** I put it live and show you how to run it.
 
 ## Code you can read
 
+- **[Food delivery app](https://github.com/Vetrivel-VP/foodapp-yt-mar22)**: My most popular project, with 190+ stars and 100+ forks.<br><sub>React, JavaScript</sub>
 - **[Seat booking system](https://github.com/Vetrivel-VP/understanding-booking-system-nextjs-prisma-2026)**: Pick seats on an interactive SVG map, with availability from a database.<br><sub>Next.js, Prisma, PostgreSQL</sub>
 - **[Personal finance tracker](https://github.com/Vetrivel-VP/expenses-tracker-web-app-nextjs-typescript-clerk-prisma-postgresssql)**: Income, expenses and savings with charts and monthly summaries.<br><sub>Next.js, Clerk, Prisma</sub>
 - **[AI mock interview](https://github.com/Vetrivel-VP/react-typescript-ai-mock-interview-november-2024)**: Practise interviews and get feedback on each answer from Gemini.<br><sub>React, TypeScript, Firebase</sub>
@@ -48,14 +77,14 @@ I also teach what I build, one complete project at a time, from the first line o
 **Data and cloud:** PostgreSQL, MongoDB, Prisma, Firebase, Supabase<br>
 **Mobile and CMS:** React Native, Expo, WordPress
 
+## Work with me
+
+Need a website, an online store or a web app? Email **[admin@codewithvetri.in](mailto:admin@codewithvetri.in)** with what you want to build and when you need it. I'll reply with a plan and a fixed price.
+
 ## Learn with me
 
 - [Free project courses](https://codewithvetri.in/courses?price=free): a marketplace, a job portal, a food delivery app and more
 - [UI components](https://codewithvetri.in/components): React and Tailwind pieces, many of them free
 - [Resume builder](https://codewithvetri.in/resume): free, with no watermark
-
-## Work with me
-
-Need a web app, a mobile app or a WordPress site? Email [admin@codewithvetri.in](mailto:admin@codewithvetri.in) with what you want to build and when you need it.
 
 <sub>Did a tutorial help you? You can [buy me a coffee](https://www.buymeacoffee.com/vetrivelravi).</sub>
